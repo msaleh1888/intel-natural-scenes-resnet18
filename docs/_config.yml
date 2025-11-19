@@ -1,0 +1,3 @@
+title: Intel Natural Scenes Classifier
+description: ResNet18-based scene classification with PyTorch
+theme: minima
