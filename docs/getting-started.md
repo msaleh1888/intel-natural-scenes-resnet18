@@ -5,8 +5,8 @@ This guide walks you through setting up the project locally and running your fir
 ## 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>.git
-cd <your-repo-folder>
+git clone https://github.com/msaleh1888/intel-natural-scenes-resnet18.git
+cd intel-natural-scenes-resnet18
 ```
 
 ## 2. Create a Virtual Environment
