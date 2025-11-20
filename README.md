@@ -70,7 +70,7 @@ intel-natural-scenes-resnet/
 │   └── utils.py
 │
 ├── models/
-│   └── intel_resnet18_best.pth
+│   └── intel_resnet18.pt          # exported checkpoint for inference (used by API project)
 │
 ├── data/          # not included in repo
 │   └── raw/
@@ -102,6 +102,25 @@ This gives a clear sense of how well the model generalizes.
 
 ---
 
+## Model Checkpoint
+
+The final trained model is exported into a lightweight checkpoint suitable for inference.
+This file is included in the repository under:
+models/intel_resnet18.pt
+
+It contains:
+
+- the trained ResNet18 weights
+- the six class labels used during inference
+- no optimizer state (keeps file size small)
+
+This checkpoint is used directly by the Intel Natural Scenes API project to serve real-time predictions.
+
+API repository:
+https://github.com/msaleh1888/intel-natural-scenes-api
+
+---
+
 ## How to Run
 
 1. Install dependencies:
@@ -130,7 +149,6 @@ Some ideas I may explore later:
 - Confusion matrix analysis  
 - Stronger augmentation  
 - Training a deeper backbone (ResNet34 / ResNet50)  
-- Exporting the model into a small inference script or API  
 - Running inference on the `seg_pred` folder  
 
 —

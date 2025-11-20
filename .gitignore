@@ -12,11 +12,11 @@ env/
 
 # Jupyter
 .ipynb_checkpoints/
+.virtual_documents/
 
 # Data & models (don't push huge files)
 data/
-models/
-*.pth
+models/intel_resnet18_best.pth
 
 # OS
 .DS_Store
